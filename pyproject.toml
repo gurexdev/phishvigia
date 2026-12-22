@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "phishvigia"
+dynamic = ["version"]
+description = "Watches for domains that impersonate your brand and explains the risk in plain Spanish or English."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "CODEGUREX" }]
+keywords = ["phishing", "typosquatting", "brand-protection", "certificate-transparency", "dns", "security"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Information Technology",
+  "Natural Language :: English",
+  "Natural Language :: Spanish",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+]
+dependencies = ["dnspython>=2.6.1", "publicsuffixlist>=1.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.urls]
+Homepage = "https://github.com/gurexdev/phishvigia"
+Issues = "https://github.com/gurexdev/phishvigia/issues"
+
+[project.scripts]
+phishvigia = "phishvigia.cli:main"
+
+[tool.hatch.version]
+path = "src/phishvigia/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/phishvigia"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501", "S101", "S104", "S105", "S106"]

@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+.venv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+# Results of your own scans: they describe your brand's exposure, keep them private.
+phishvigia-data/
+phishvigia.toml
+.env

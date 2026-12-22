@@ -1,0 +1,26 @@
+# The unit tests never use the network. This tries the real services once a week.
+name: Live check
+
+on:
+  schedule:
+    - cron: "23 9 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [tests/live_check.py, .github/workflows/live.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install .
+      - run: python tests/live_check.py
+      - run: phishvigia scan codegurex.com --lang es --no-alerts
