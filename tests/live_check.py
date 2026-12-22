@@ -17,8 +17,10 @@ def step(name, run, ok):
     except (SourceError, webcheck.WebError) as exc:
         result, good = exc, False
     # A free service that is down today is not a bug here. A wrong answer may be one.
-    down = isinstance(result, SourceError) and (
-        "timed out" in str(result) or (result.status or 0) >= 500
+    down = (
+        isinstance(result, SourceError)
+        and "empty" not in str(result)
+        and (result.status is None or result.status >= 500)
     )
     failed |= not good and not down
     print("ok  " if good else "DOWN" if down else "FAIL", name, str(result)[:300], flush=True)
