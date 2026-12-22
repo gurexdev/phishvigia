@@ -24,3 +24,4 @@ jobs:
       - run: pip install .
       - run: python tests/live_check.py
       - run: phishvigia scan codegurex.com --lang es --no-alerts
+        if: ${{ !cancelled() }}

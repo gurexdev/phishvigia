@@ -22,7 +22,7 @@ def search(
     *,
     expect_results: bool = False,
     fetch: Callable = get_json,
-    attempts: int = 3,
+    attempts: int = 2,
     sleep: Callable[[float], None] = time.sleep,
 ) -> dict[str, str]:
     """Map each suspicious name to the technique: 'certificate' or 'subdomain'.

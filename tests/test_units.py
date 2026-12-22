@@ -120,7 +120,7 @@ def test_certificates_retry_then_fail():
 
     with pytest.raises(SourceError):
         certs.search("codegurex", fetch=fetch, sleep=lambda _s: None)
-    assert len(calls) == 3
+    assert len(calls) == 2
 
 
 RDAP = {
