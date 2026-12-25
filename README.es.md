@@ -117,7 +117,13 @@ La lista de dominios nuevos es de [hagezi/nrd](https://github.com/hagezi/nrd) (G
 de Stamus Labs. Se descarga al usarla y no forma parte de este repositorio. Los certificados
 vienen de [crt.sh](https://crt.sh), de Sectigo.
 
-## Contribuir
+## Sugerencias
 
 Lee [CONTRIBUTING.md](CONTRIBUTING.md). Las vulnerabilidades se comunican como indica
-[SECURITY.md](SECURITY.md). Licencia [MIT](LICENSE).
+[SECURITY.md](SECURITY.md).
+
+## Licencia
+
+© 2026 CodeGurex. **Todos los derechos reservados.** Puedes descargarlo y usarlo gratis, sin
+modificarlo. No puedes modificarlo, copiarlo ni redistribuirlo sin permiso por escrito. Lee la
+[licencia completa](LICENSE).

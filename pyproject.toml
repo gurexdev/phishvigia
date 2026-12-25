@@ -8,7 +8,7 @@ dynamic = ["version"]
 description = "Watches for domains that impersonate your brand and explains the risk in plain Spanish or English."
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
+license = "LicenseRef-Proprietary"
 license-files = ["LICENSE"]
 authors = [{ name = "CODEGUREX" }]
 keywords = ["phishing", "typosquatting", "brand-protection", "certificate-transparency", "dns", "security"]

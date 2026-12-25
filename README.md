@@ -117,7 +117,13 @@ The list of new domains comes from [hagezi/nrd](https://github.com/hagezi/nrd) (
 data from Stamus Labs. It is downloaded when used and is not part of this repository. Certificates
 come from [crt.sh](https://crt.sh), by Sectigo.
 
-## Contributing
+## Suggestions
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md). Report vulnerabilities as described in
-[SECURITY.md](SECURITY.md). [MIT](LICENSE) licensed.
+[SECURITY.md](SECURITY.md).
+
+## License
+
+© 2026 CodeGurex. **All rights reserved.** You may download and use it free of charge, unmodified.
+You may not modify, copy or redistribute it without written permission. Read the
+[full license](LICENSE).
